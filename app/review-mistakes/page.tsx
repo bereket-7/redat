@@ -1,0 +1,1 @@
+"use client";\nimport { Quiz } from "@/components/Quiz";\nexport default function Page(){return <Quiz mode="mistakes"/>}\n
