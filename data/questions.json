@@ -1,0 +1,442 @@
+[
+  {
+    "id": 1,
+    "category": "Road Signs",
+    "question_am": "რას ნიშნავს წითელი რგოლით შემოსაზღვრული საგზაო ნიშანი?",
+    "question_en": "What does a road sign with a red circular border generally indicate?",
+    "options_am": [
+      "აკრძალვას ან შეზღუდვას",
+      "სასტუმროს მდებარეობას",
+      "სერვის ცენტრს",
+      "ტურისტულ ადგილს"
+    ],
+    "options_en": [
+      "A prohibition or restriction",
+      "A hotel location",
+      "A service center",
+      "A tourist attraction"
+    ],
+    "correct_index": 0,
+    "explanation_am": "წითელი რგოლი ხშირად მიუთითებს აკრძალვაზე ან შეზღუდვაზე. ყოველთვის წაიკითხეთ ნიშნის სიმბოლო.",
+    "explanation_en": "A red circular border commonly indicates a prohibition or restriction. Always read the symbol inside the sign.",
+    "image": "⛔"
+  },
+  {
+    "id": 2,
+    "category": "Road Signs",
+    "question_am": "რას მოითხოვს „STOP“ ნიშანი?",
+    "question_en": "What must a driver do at a STOP sign?",
+    "options_am": [
+      "შეანელოს მხოლოდ თუ სხვა მანქანაა",
+      "სრულად გაჩერდეს და უსაფრთხოდ გააგრძელოს",
+      "დაუკრას საყვირს",
+      "გააგრძელოს სვლა"
+    ],
+    "options_en": [
+      "Slow only if another car is present",
+      "Come to a complete stop, then proceed when safe",
+      "Sound the horn",
+      "Continue driving"
+    ],
+    "correct_index": 1,
+    "explanation_am": "STOP ნიშანთან სრულად გაჩერდით შესაბამის ხაზთან ან უსაფრთხო ადგილას და გზა დაუთმეთ საჭიროებისამებრ.",
+    "explanation_en": "Stop completely at the stop line or a safe position, then yield as required before proceeding.",
+    "image": "🛑"
+  },
+  {
+    "id": 3,
+    "category": "Road Signs",
+    "question_am": "სამკუთხა გამაფრთხილებელი ნიშანი რას გვატყობინებს?",
+    "question_en": "What does a triangular warning sign tell drivers?",
+    "options_am": [
+      "წინ შეიძლება იყოს საფრთხე",
+      "აქ პარკირება უფასოა",
+      "გზა ყოველთვის ცალმხრივია",
+      "საწვავის სადგურია"
+    ],
+    "options_en": [
+      "There may be a hazard ahead",
+      "Parking is always free",
+      "The road is always one-way",
+      "There is a fuel station"
+    ],
+    "correct_index": 0,
+    "explanation_am": "სამკუთხა გამაფრთხილებელი ნიშნები მძღოლს წინ არსებული შესაძლო საფრთხის შესახებ აფრთხილებს.",
+    "explanation_en": "Triangular warning signs alert drivers to a possible hazard ahead; adjust speed and attention.",
+    "image": "⚠️"
+  },
+  {
+    "id": 4,
+    "category": "Road Signs",
+    "question_am": "ლურჯი წრიული ნიშანი ხშირად რას აღნიშნავს?",
+    "question_en": "What does a blue circular sign commonly indicate?",
+    "options_am": [
+      "სავალდებულო მოქმედებას ან მიმართულებას",
+      "სრული აკრძალვას",
+      "საფრთხის დასრულებას",
+      "საგზაო სამუშაოების დასასრულს"
+    ],
+    "options_en": [
+      "A mandatory action or direction",
+      "A complete prohibition",
+      "End of danger",
+      "End of road works"
+    ],
+    "correct_index": 0,
+    "explanation_am": "ლურჯი წრიული ნიშნები ხშირად სავალდებულო მიმართულებას ან მოქმედებას მიუთითებს.",
+    "explanation_en": "Blue circular signs commonly prescribe a required direction or action.",
+    "image": "🔵"
+  },
+  {
+    "id": 5,
+    "category": "Road Signs",
+    "question_am": "რას ნიშნავს ქვეითთა გადასასვლელის ნიშანი?",
+    "question_en": "What does a pedestrian crossing sign indicate?",
+    "options_am": [
+      "ქვეითები შეიძლება კვეთდნენ გზას",
+      "მანქანებმა უნდა გაზარდონ სიჩქარე",
+      "პარკირება ნებადართულია",
+      "გზა მხოლოდ სატვირთოებისთვისაა"
+    ],
+    "options_en": [
+      "Pedestrians may be crossing the road",
+      "Vehicles should speed up",
+      "Parking is permitted",
+      "The road is for trucks only"
+    ],
+    "correct_index": 0,
+    "explanation_am": "შეამცირეთ სიჩქარე, დააკვირდით ქვეითებს და საჭიროებისას დაუთმეთ გზა.",
+    "explanation_en": "Reduce speed, watch for pedestrians, and yield where required.",
+    "image": "🚸"
+  },
+  {
+    "id": 6,
+    "category": "Traffic Rules",
+    "question_am": "რატომ უნდა გამოიყენოთ უსაფრთხოების ღვედი?",
+    "question_en": "Why should you wear a seat belt?",
+    "options_am": [
+      "მხოლოდ ჯარიმის თავიდან ასაცილებლად",
+      "შეჯახებისას დაზიანების რისკის შესამცირებლად",
+      "საწვავის დასაზოგად",
+      "მანქანის გასაჩერებლად"
+    ],
+    "options_en": [
+      "Only to avoid a fine",
+      "To reduce the risk of injury in a crash",
+      "To save fuel",
+      "To stop the vehicle"
+    ],
+    "correct_index": 1,
+    "explanation_am": "ღვედი შეჯახებისას მგზავრის სხეულის წინ გადაგდების და მძიმე დაზიანების რისკს ამცირებს.",
+    "explanation_en": "Seat belts help restrain occupants and reduce the risk of serious injury in a collision.",
+    "image": "🚗"
+  },
+  {
+    "id": 7,
+    "category": "Traffic Rules",
+    "question_am": "რას აკეთებთ შუქნიშნის წითელ შუქზე?",
+    "question_en": "What should you do when the traffic light is red?",
+    "options_am": [
+      "გაჩერდეთ გაჩერების ხაზამდე",
+      "გააგრძელოთ თუ გზა ცარიელია",
+      "მხოლოდ შეანელოთ",
+      "მოუხვიოთ ნებისმიერი მიმართულებით"
+    ],
+    "options_en": [
+      "Stop before the stop line",
+      "Proceed if the road looks empty",
+      "Only slow down",
+      "Turn in any direction"
+    ],
+    "correct_index": 0,
+    "explanation_am": "წითელი შუქი გაჩერებას მოითხოვს. დაელოდეთ ნებადართულ სიგნალს.",
+    "explanation_en": "A red light requires you to stop. Wait for a signal that permits movement.",
+    "image": "🚦"
+  },
+  {
+    "id": 8,
+    "category": "Traffic Rules",
+    "question_am": "როდის არის უსაფრთხო მობილური ტელეფონის გამოყენება მართვისას?",
+    "question_en": "When is it safe to use a mobile phone while driving?",
+    "options_am": [
+      "როცა ნელა მოძრაობთ",
+      "როცა გზა სწორია",
+      "როცა უსაფრთხოდ გაჩერებული ხართ",
+      "ყოველთვის სპიკერზე"
+    ],
+    "options_en": [
+      "When driving slowly",
+      "On a straight road",
+      "When safely parked",
+      "Whenever using speaker mode"
+    ],
+    "correct_index": 2,
+    "explanation_am": "ყურადღების გაფანტვის თავიდან ასაცილებლად ტელეფონი გამოიყენეთ მხოლოდ უსაფრთხოდ გაჩერების შემდეგ.",
+    "explanation_en": "Avoid distraction. Use your phone only after stopping and parking safely.",
+    "image": "📵"
+  },
+  {
+    "id": 9,
+    "category": "Traffic Rules",
+    "question_am": "რას უნდა აკეთებდეთ წვიმიან ამინდში?",
+    "question_en": "What should you do when driving in rain?",
+    "options_am": [
+      "გაზარდოთ სიჩქარე",
+      "გაზარდოთ დისტანცია და შეამციროთ სიჩქარე",
+      "მკვეთრად დაამუხრუჭოთ მუდმივად",
+      "გამორთოთ ფარები"
+    ],
+    "options_en": [
+      "Increase speed",
+      "Increase following distance and reduce speed",
+      "Brake sharply all the time",
+      "Turn off headlights"
+    ],
+    "correct_index": 1,
+    "explanation_am": "სველ გზაზე მოჭიდება მცირდება და გაჩერების მანძილი იზრდება. იმოძრავეთ ფრთხილად.",
+    "explanation_en": "Wet roads reduce grip and increase stopping distance. Drive gently and leave more space.",
+    "image": "🌧️"
+  },
+  {
+    "id": 10,
+    "category": "Traffic Rules",
+    "question_am": "რას ნიშნავს უწყვეტი ცენტრალური ხაზი, თუ წესები გასწრებას კრძალავს?",
+    "question_en": "What does a continuous centre line mean where overtaking is prohibited?",
+    "options_am": [
+      "შეიძლება ნებისმიერ დროს გასწრება",
+      "არ გადაკვეთოთ ხაზი გასასწრებად",
+      "გაჩერდეთ გზის შუაში",
+      "მხოლოდ მოტოციკლეტებს შეუძლიათ გადაკვეთა"
+    ],
+    "options_en": [
+      "Overtaking is always allowed",
+      "Do not cross the line to overtake",
+      "Stop in the middle of the road",
+      "Only motorcycles may cross"
+    ],
+    "correct_index": 1,
+    "explanation_am": "უწყვეტი ხაზი ჩვეულებრივ ზღუდავს მის გადაკვეთას. მიჰყევით ადგილზე მოქმედ ნიშნებსა და წესებს.",
+    "explanation_en": "A continuous line generally restricts crossing. Follow the signs and road rules in force.",
+    "image": "〰️"
+  },
+  {
+    "id": 11,
+    "category": "Right of Way",
+    "question_am": "ქვეითი უკვე იმყოფება მონიშნულ გადასასვლელზე. რა უნდა გააკეთოთ?",
+    "question_en": "A pedestrian is already on a marked crossing. What should you do?",
+    "options_am": [
+      "დაუთმოთ გზა და საჭიროებისას გაჩერდეთ",
+      "სიგნალი მისცეთ და გააგრძელოთ",
+      "მოუაროთ ახლოს",
+      "აჩქარდეთ"
+    ],
+    "options_en": [
+      "Yield and stop if necessary",
+      "Honk and continue",
+      "Pass very close",
+      "Speed up"
+    ],
+    "correct_index": 0,
+    "explanation_am": "ქვეითის უსაფრთხოება პრიორიტეტულია. შეანელეთ და დაუთმეთ გადასასვლელზე მყოფ ქვეითს.",
+    "explanation_en": "Pedestrian safety comes first. Slow down and yield to a pedestrian on the crossing.",
+    "image": "🚶"
+  },
+  {
+    "id": 12,
+    "category": "Right of Way",
+    "question_am": "არარეგულირებულ გზაჯვარედინზე როგორ უნდა იმოქმედოთ?",
+    "question_en": "How should you approach an uncontrolled intersection?",
+    "options_am": [
+      "შეანელოთ, დააკვირდეთ და იმოქმედოთ მოქმედი პრიორიტეტის წესებით",
+      "ყოველთვის პირველი გაიაროთ",
+      "არ შეანელოთ",
+      "მხოლოდ საყვირს დაეყრდნოთ"
+    ],
+    "options_en": [
+      "Slow down, observe, and follow applicable priority rules",
+      "Always go first",
+      "Do not slow down",
+      "Rely only on the horn"
+    ],
+    "correct_index": 0,
+    "explanation_am": "შეამცირეთ სიჩქარე, შეაფასეთ ყველა მიმართულება და დაიცავით ადგილობრივი პრიორიტეტის წესები.",
+    "explanation_en": "Reduce speed, assess all approaches, and follow the applicable local priority rules.",
+    "image": "↔️"
+  },
+  {
+    "id": 13,
+    "category": "Right of Way",
+    "question_am": "როცა სასწრაფო დახმარების მანქანა სპეციალური სიგნალით უახლოვდება, რა უნდა ქნათ?",
+    "question_en": "An emergency vehicle approaches using its warning signals. What should you do?",
+    "options_am": [
+      "გზა უსაფრთხოდ დაუთმოთ",
+      "მის უკან აჩქარდეთ",
+      "გზა გადაუკეტოთ",
+      "არ მიაქციოთ ყურადღება"
+    ],
+    "options_en": [
+      "Make way safely",
+      "Speed up behind it",
+      "Block its path",
+      "Ignore it"
+    ],
+    "correct_index": 0,
+    "explanation_am": "შეინარჩუნეთ სიმშვიდე, შეაფასეთ გარემო და უსაფრთხოდ გაათავისუფლეთ გზა.",
+    "explanation_en": "Stay calm, check your surroundings, and safely clear the way in accordance with local rules.",
+    "image": "🚑"
+  },
+  {
+    "id": 14,
+    "category": "Right of Way",
+    "question_am": "მარცხნივ მოხვევისას რას უნდა მიაქციოთ ყურადღება?",
+    "question_en": "When turning left, what should you pay attention to?",
+    "options_am": [
+      "შემხვედრ მოძრაობასა და ქვეითებს",
+      "მხოლოდ უკანა ხედვის სარკეს",
+      "მხოლოდ სიჩქარის მაჩვენებელს",
+      "მხოლოდ მგზავრებს"
+    ],
+    "options_en": [
+      "Oncoming traffic and pedestrians",
+      "Only the rear-view mirror",
+      "Only the speedometer",
+      "Only passengers"
+    ],
+    "correct_index": 0,
+    "explanation_am": "მარცხნივ მოხვევისას შეამოწმეთ შემხვედრი ნაკადი, ქვეითები და სიგნალები; დაუთმეთ გზა საჭიროებისამებრ.",
+    "explanation_en": "Check oncoming traffic, pedestrians, and signals; yield as required before turning.",
+    "image": "↰"
+  },
+  {
+    "id": 15,
+    "category": "Safety",
+    "question_am": "თუ მართვისას ძალიან დაღლილი ხართ, რა არის საუკეთესო მოქმედება?",
+    "question_en": "If you feel very tired while driving, what is the best action?",
+    "options_am": [
+      "გააგრძელოთ ფანჯრის გაღებით",
+      "უსაფრთხო ადგილას გაჩერდეთ და დაისვენოთ",
+      "მუსიკა ხმამაღლა ჩართოთ",
+      "სიჩქარე გაზარდოთ"
+    ],
+    "options_en": [
+      "Continue with the window open",
+      "Stop in a safe place and rest",
+      "Turn music up loudly",
+      "Increase speed"
+    ],
+    "correct_index": 1,
+    "explanation_am": "დაღლილობა ამცირებს რეაქციის სისწრაფეს. გააჩერეთ მანქანა უსაფრთხო ადგილას და დაისვენეთ.",
+    "explanation_en": "Fatigue slows reaction time. Stop somewhere safe and rest before continuing.",
+    "image": "😴"
+  },
+  {
+    "id": 16,
+    "category": "Safety",
+    "question_am": "ავარიის შემდეგ პირველ რიგში რა უნდა გააკეთოთ?",
+    "question_en": "What should you do first after a crash?",
+    "options_am": [
+      "უზრუნველყოთ ადგილის უსაფრთხოება და შეამოწმოთ დაშავებულები",
+      "დაუყოვნებლივ დატოვოთ ადგილი",
+      "გადაიღოთ ფოტოები მოძრაობის შუაში",
+      "გადააადგილოთ ყველა დაშავებული"
+    ],
+    "options_en": [
+      "Make the scene safe and check for injured people",
+      "Leave immediately",
+      "Take photos in the middle of traffic",
+      "Move every injured person"
+    ],
+    "correct_index": 0,
+    "explanation_am": "თავიდან აიცილეთ დამატებითი საფრთხე, გამოიძახეთ გადაუდებელი დახმარება საჭიროებისას და მიჰყევით ოპერატორის მითითებებს.",
+    "explanation_en": "Prevent further danger, call emergency services when needed, and follow the operator's instructions. Avoid moving injured people unless there is immediate danger.",
+    "image": "🦺"
+  },
+  {
+    "id": 17,
+    "category": "Safety",
+    "question_am": "რატომ არის სახიფათო ალკოჰოლის მიღების შემდეგ მართვა?",
+    "question_en": "Why is driving after drinking alcohol dangerous?",
+    "options_am": [
+      "ამცირებს ყურადღებასა და რეაქციის უნარს",
+      "აუმჯობესებს მხედველობას",
+      "ამცირებს გაჩერების მანძილს",
+      "არანაირ გავლენას არ ახდენს"
+    ],
+    "options_en": [
+      "It impairs attention and reaction",
+      "It improves vision",
+      "It reduces stopping distance",
+      "It has no effect"
+    ],
+    "correct_index": 0,
+    "explanation_am": "ალკოჰოლი აზიანებს განსჯას, კოორდინაციასა და რეაქციას. არ მართოთ ალკოჰოლის მიღების შემდეგ.",
+    "explanation_en": "Alcohol impairs judgement, coordination, and reaction. Never drive after drinking.",
+    "image": "🚫"
+  },
+  {
+    "id": 18,
+    "category": "Vehicle Basics",
+    "question_am": "მართვის დაწყებამდე რა უნდა შეამოწმოთ?",
+    "question_en": "What should you check before starting a journey?",
+    "options_am": [
+      "საბურავები, მუხრუჭები, განათება და სარკეები",
+      "მხოლოდ რადიო",
+      "მხოლოდ საღებავი",
+      "მხოლოდ სანომრე ნიშანი"
+    ],
+    "options_en": [
+      "Tyres, brakes, lights, and mirrors",
+      "Only the radio",
+      "Only the paint",
+      "Only the number plate"
+    ],
+    "correct_index": 0,
+    "explanation_am": "წინასწარი შემოწმება ეხმარება ხარვეზების აღმოჩენასა და უსაფრთხო მგზავრობას.",
+    "explanation_en": "A basic pre-trip check helps identify problems and supports safer travel.",
+    "image": "🔧"
+  },
+  {
+    "id": 19,
+    "category": "Vehicle Basics",
+    "question_am": "რას შეიძლება ნიშნავდეს საბურავში დაბალი წნევა?",
+    "question_en": "What can low tyre pressure cause?",
+    "options_am": [
+      "მართვისა და დამუხრუჭების გაუარესებას",
+      "საწვავის მოხმარების შემცირებას ყოველთვის",
+      "მუხრუჭების გაუმჯობესებას",
+      "არაფერს"
+    ],
+    "options_en": [
+      "Worse handling and braking performance",
+      "Always lower fuel consumption",
+      "Improved braking",
+      "Nothing"
+    ],
+    "correct_index": 0,
+    "explanation_am": "არასწორი წნევა გავლენას ახდენს მართვაზე, საბურავის ცვეთასა და საწვავის ხარჯვაზე. შეამოწმეთ მწარმოებლის რეკომენდაცია.",
+    "explanation_en": "Incorrect pressure affects handling, tyre wear, and fuel use. Follow the vehicle manufacturer's recommended pressure.",
+    "image": "🛞"
+  },
+  {
+    "id": 20,
+    "category": "Vehicle Basics",
+    "question_am": "რას აკეთებს ანტიფრიზი/გამაგრილებელი სითხე?",
+    "question_en": "What does engine coolant do?",
+    "options_am": [
+      "ეხმარება ძრავის ტემპერატურის რეგულირებას",
+      "ზეთს ცვლის",
+      "საბურავებს აბერავს",
+      "ფარებს წმენდს"
+    ],
+    "options_en": [
+      "Helps regulate engine temperature",
+      "Replaces engine oil",
+      "Inflates tyres",
+      "Cleans headlights"
+    ],
+    "correct_index": 0,
+    "explanation_am": "გამაგრილებელი სითხე ძრავის გადახურების თავიდან აცილებაში მონაწილეობს. დონე შეამოწმეთ მხოლოდ უსაფრთხო პირობებში.",
+    "explanation_en": "Coolant helps prevent engine overheating. Check its level only under safe conditions and follow the manual.",
+    "image": "🌡️"
+  }
+]
