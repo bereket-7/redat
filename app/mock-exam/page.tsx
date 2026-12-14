@@ -1,1 +1,7 @@
-"use client";\nimport { Quiz } from "@/components/Quiz"\nexport default function Page(){return <Quiz mode="mock"/>}\n
+"use client";
+
+import { Quiz } from "@/components/Quiz";
+
+export default function Page() {
+  return <Quiz mode="mock" />;
+}
